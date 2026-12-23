@@ -8,7 +8,7 @@ The plugin helps protect WordPress websites against repeated failed login attemp
 
 ### 1. Login Protection
 - Tracks failed WordPress login attempts.
-- Allows a maximum of 5 failed attempts before triggering a lockout.
+- Allows a maximum of 2 failed attempts before triggering a lockout.
 - Identifies visitors using their IP addresses.
 
 ### 2. Automatic IP Lockout
